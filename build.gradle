@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.mythrix.aifactsmystery'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.mythrix.aifactsmystery'
+        minSdk 23
+        targetSdk 32
+        versionCode 1
+        versionName '0.1.0'
+    }
+}
